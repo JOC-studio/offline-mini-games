@@ -1,0 +1,38 @@
+# Credentials and local configuration
+.env
+.env.*
+**/key.properties
+**/local.properties
+**/google-services.json
+**/GoogleService-Info.plist
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.hprof
+
+# Flutter, Android and IDE output
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.gradle/
+**/.cxx/
+**/build/
+**/coverage/
+**/ephemeral/
+**/.idea/
+**/GeneratedPluginRegistrant.java
+*.iml
+*.log
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
+
+# Local validation and packaging output
+artifacts/
+reports/
+*.zip
+**/.kotlin/
